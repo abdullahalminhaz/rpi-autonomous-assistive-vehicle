@@ -2,7 +2,7 @@
 
 **Author & Presenter:** Abdullah Al Minhaz — Department of Electrical and Electronic Engineering (EEE), Jamalpur Science & Technology University (JSTU)  
 **Demo & Video Showcase:** [LinkedIn Project Post](https://lnkd.in/p/gcfa4y4N)  
-**Presentation Deck:** [`docs/Final_Presentation.pptx`](docs/Final_Presentation.pptx)
+**Presentation Deck:** [`Final_Presentation.pptx`](https://docs.google.com/presentation/d/13hHHpmSxX_0ys_uB8WTPqgc2E9-FHPjV/edit?usp=sharing&ouid=112691894008595542058&rtpof=true&sd=true)
 
 ---
 
